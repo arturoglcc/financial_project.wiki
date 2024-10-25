@@ -1,1 +1,0 @@
-here i'm and my team are gonna write which technologies we are gonna use and why
