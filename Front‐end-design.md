@@ -6,4 +6,9 @@ Sign Up:
     
 Hamburger menu:  
 ![Hamburger menu](https://github.com/user-attachments/assets/3b362397-9d2b-48bd-9882-86b3f910bd05)
-
+   
+User settings:
+![Edit Profile](https://github.com/user-attachments/assets/ce8de6b1-c186-4f56-91a9-3c9e9324b6b1)
+   
+Home:
+![Home](https://github.com/user-attachments/assets/7977a785-ba28-46da-8dbc-0a5bd70dd0bf)
