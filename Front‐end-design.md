@@ -11,4 +11,4 @@ User settings:
 ![Edit Profile](https://github.com/user-attachments/assets/ce8de6b1-c186-4f56-91a9-3c9e9324b6b1)
    
 Home:  
-![Home](https://github.com/user-attachments/assets/7977a785-ba28-46da-8dbc-0a5bd70dd0bf)
+![Home](https://github.com/user-attachments/assets/f5c0bd68-05f6-458c-b8e9-5eb224e92110)
