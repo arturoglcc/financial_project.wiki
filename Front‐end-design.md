@@ -12,3 +12,9 @@ User settings:
    
 Home:  
 ![Home](https://github.com/user-attachments/assets/f5c0bd68-05f6-458c-b8e9-5eb224e92110)
+  
+Add income:  
+![Add income](https://github.com/user-attachments/assets/82b70543-28f6-4426-8d06-720043be5453)
+  
+Add outlay:  
+![Add outlay](https://github.com/user-attachments/assets/68b86119-c1bc-474b-965f-653ca310a740)
